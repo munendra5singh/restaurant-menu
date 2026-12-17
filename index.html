@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#241814" />
+  <meta name="description" content="Discover delicious Indian and Indo-Chinese food at Spice Garden Kitchen. Explore our digital menu, choose your favourite dishes and order conveniently through WhatsApp." />
+  <title>Spice Garden Kitchen | Premium Indian &amp; Indo-Chinese Restaurant</title>
+  <link rel="canonical" href="https://munendra5singh.github.io/restaurant-menu/" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Open Graph / WhatsApp / Social Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Spice Garden Kitchen" />
+  <meta property="og:title" content="Spice Garden Kitchen | Premium Indian &amp; Indo-Chinese Restaurant" />
+  <meta property="og:description" content="Discover delicious Indian and Indo-Chinese food at Spice Garden Kitchen. Explore our digital menu, choose your favourite dishes and order conveniently through WhatsApp." />
+  <meta property="og:url" content="https://munendra5singh.github.io/restaurant-menu/" />
+  <meta property="og:image" content="https://munendra5singh.github.io/restaurant-menu/assets/og-cover.jpg" />
+  <meta property="og:image:secure_url" content="https://munendra5singh.github.io/restaurant-menu/assets/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Spice Garden Kitchen — Authentic Indian &amp; Indo-Chinese Flavors, Served Fresh." />
+
+  <!-- Twitter / X Preview Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Spice Garden Kitchen | Premium Indian &amp; Indo-Chinese Restaurant" />
+  <meta name="twitter:description" content="Discover delicious Indian and Indo-Chinese food at Spice Garden Kitchen. Explore our digital menu, choose your favourite dishes and order conveniently through WhatsApp." />
+  <meta name="twitter:image" content="https://munendra5singh.github.io/restaurant-menu/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Spice Garden Kitchen — Authentic Indian &amp; Indo-Chinese Flavors, Served Fresh." />
+
+  <!-- Restaurant Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Spice Garden Kitchen",
+      "url": "https://munendra5singh.github.io/restaurant-menu/",
+      "image": "https://munendra5singh.github.io/restaurant-menu/assets/og-cover.jpg",
+      "telephone": "+919027523282",
+      "servesCuisine": ["Indian", "Indo-Chinese"],
+      "priceRange": "₹₹",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "42 MG Road, Indiranagar",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560038",
+        "addressCountry": "IN"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "23:00"
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="assets/hero-feast.webp" type="image/webp" fetchpriority="high" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Branded Luxury Opening Animation (Auto-dismisses cleanly, never blocks interaction) -->
+  <div id="brand-splash" class="brand-splash" aria-hidden="true">
+    <div class="brand-splash-inner">
+      <div class="splash-logo-wrap">
+        <picture>
+          <source srcset="assets/logo.webp" type="image/webp" />
+          <img src="assets/logo.png" alt="Spice Garden Kitchen" width="256" height="256" decoding="async" class="splash-logo-img" />
+        </picture>
+      </div>
+      <div class="splash-rule" aria-hidden="true"></div>
+      <h2 class="splash-title">Spice Garden Kitchen</h2>
+      <p class="splash-tagline">Authentic Indian &amp; Indo-Chinese Flavors</p>
+    </div>
+  </div>
+
+  <!-- Compact Table Identification & Language Bar (Locked to QR Table) -->
+  <div id="table-banner" class="table-banner" role="region" aria-label="Table Identification">
+    <div class="container table-banner-inner">
+      <div class="banner-left">
+        <div class="banner-brand">
+          <img id="banner-logo" src="assets/logo.png" alt="" width="26" height="26" decoding="async" class="banner-brand-logo" />
+          <span id="banner-restaurant-name" class="banner-brand-name">Spice Garden Kitchen</span>
+        </div>
+        <div class="table-pill" aria-live="polite">
+          <span class="table-dot" aria-hidden="true"></span>
+          <span id="table-status-text" class="table-status-text">Table: Not Assigned</span>
+        </div>
+      </div>
+
+      <div class="banner-right">
+        <span id="banner-status-badge" class="banner-status-pill status-open">Open</span>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" id="lang-en-btn" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" id="lang-hi-btn" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Invalid Table Warning Banner -->
+  <div id="table-warning" class="table-warning hidden" role="alert">
+    <div class="container table-warning-inner">
+      <span id="table-warning-text"></span>
+      <button type="button" id="dismiss-warning-btn" class="btn-icon-close" aria-label="Dismiss warning">&times;</button>
+    </div>
+  </div>
+
+  <!-- Restaurant Closed / Ordering Paused Banner -->
+  <div id="ordering-closed-banner" class="ordering-closed-banner hidden" role="alert">
+    <div class="container ordering-closed-inner">
+      <span id="ordering-closed-text"></span>
+    </div>
+  </div>
+
+  <!-- Editorial Luxury Restaurant Hero -->
+  <header class="hero-section">
+    <div class="hero-media" aria-hidden="true">
+      <picture>
+        <source srcset="assets/hero-feast.webp" type="image/webp" />
+        <img src="assets/hero-feast.jpg" alt="" width="1600" height="900" class="hero-bg-img" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow-row">
+        <span class="hero-kicker" data-i18n="heroKicker">Curated Table Dining &bull; DEHRADUN</span>
+        <span id="open-status-badge" class="status-badge status-open">Open Now</span>
+        <span id="hero-table-pill" class="hero-table-badge">Table: Not Assigned</span>
+      </div>
+
+      <div class="brand-row hero-brand-row">
+        <div class="brand-logo-frame hero-logo-frame">
+          <img id="restaurant-logo" src="assets/logo.png" alt="Spice Garden Kitchen Logo" width="72" height="72" decoding="async" class="brand-logo" />
+        </div>
+        <div class="brand-info">
+          <h1 id="restaurant-name" class="restaurant-name hero-title">Spice Garden Kitchen</h1>
+          <p id="restaurant-tagline" class="restaurant-tagline hero-tagline">Authentic Indian &amp; Indo-Chinese Flavors, Served Fresh.</p>
+          <p id="next-opening-info" class="next-opening-info hidden"></p>
+        </div>
+      </div>
+
+      <div class="hero-meta-strip">
+        <div class="meta-item">
+          <svg class="meta-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span id="restaurant-address">L no.2, Jakhan, Rajpur road, Dehradun 248001</span>
+        </div>
+        <span class="meta-sep" aria-hidden="true">&bull;</span>
+        <div class="meta-item">
+          <svg class="meta-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span id="restaurant-hours">10:00 AM – 11:00 PM</span>
+        </div>
+      </div>
+
+      <div class="hero-actions-wrap">
+        <div class="header-actions hero-quick-actions">
+          <a id="call-btn" href="tel:+919027523282" class="action-pill action-call">
+            <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span data-i18n="callBtn">Call</span>
+          </a>
+          <a id="whatsapp-contact-btn" href="#" target="_blank" rel="noopener noreferrer" class="action-pill action-whatsapp">
+            <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span data-i18n="whatsappBtn">WhatsApp</span>
+          </a>
+          <a id="maps-btn" href="#" target="_blank" rel="noopener noreferrer" class="action-pill action-maps">
+            <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+              <line x1="9" y1="3" x2="9" y2="18"></line>
+              <line x1="15" y1="6" x2="15" y2="21"></line>
+            </svg>
+            <span data-i18n="directionsBtn">Directions</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Digital Menu Experience (App-First Hierarchy) -->
+  <main class="container main-content">
+    <!-- B. Search & Dietary Filter Bar -->
+    <section class="menu-controls" aria-label="Search and Filters">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          id="menu-search"
+          class="search-input"
+          placeholder="Search dishes, cuisines..."
+          aria-label="Search menu dishes"
+        />
+        <button type="button" id="clear-search-btn" class="clear-search-btn hidden" aria-label="Clear search">&times;</button>
+      </div>
+      <div class="veg-filter-group" role="group" aria-label="Dietary filter">
+        <button type="button" class="filter-chip active" data-diet="all" data-i18n="filterAll">All</button>
+        <button type="button" class="filter-chip" data-diet="veg">
+          <span class="diet-dot-sm is-veg" aria-hidden="true"></span>
+          <span data-i18n="filterVeg">Veg</span>
+        </button>
+        <button type="button" class="filter-chip" data-diet="nonveg">
+          <span class="diet-dot-sm is-nonveg" aria-hidden="true"></span>
+          <span data-i18n="filterNonVeg">Non-Veg</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- C. Horizontal Circular Food Categories -->
+    <nav class="category-nav-wrapper" aria-label="Food Categories">
+      <div id="category-tabs" class="category-tabs" role="tablist"></div>
+    </nav>
+
+    <!-- C2. Smart Search Results Section (Only shown when searching; Normal Menu remains below) -->
+    <section id="search-results-section" class="search-results-section hidden" aria-label="Search Results">
+      <div class="section-editorial-head search-results-head">
+        <div>
+          <span class="editorial-eyebrow" data-i18n="searchResultsEyebrow">Smart Search</span>
+          <h2 id="search-results-title" class="editorial-heading" data-i18n="searchResultsTitle">Search Results</h2>
+        </div>
+        <div class="search-results-actions">
+          <span id="search-results-count" class="menu-total-badge">0 Dishes</span>
+          <button type="button" id="search-section-clear-btn" class="search-section-clear-btn" data-i18n="clearSearchLabel">Clear</button>
+        </div>
+      </div>
+      <div id="search-results-grid" class="menu-grid"></div>
+      <div id="search-results-empty" class="empty-state hidden">
+        <p class="empty-state-title" data-i18n="emptyMenuTitle">No dishes match your filter</p>
+        <p class="empty-state-sub" data-i18n="emptySearchSub">Try checking spelling or searching another dish name in English or Hindi.</p>
+        <button type="button" id="empty-search-clear-btn" class="btn btn-secondary" data-i18n="clearSearchBtn">Clear Search</button>
+      </div>
+    </section>
+
+    <!-- D. Promotional Banner: Today's Specials & Configured Offers -->
+    <section id="promo-banner-section" class="promo-banner-section" aria-label="Today's Specials and Offers">
+      <div id="promo-banner-card" class="promo-banner-card"></div>
+    </section>
+
+    <!-- E. Popular Dishes Carousel / Grid -->
+    <section id="signature-section" class="signature-band" aria-label="Popular Dishes">
+      <div class="section-editorial-head">
+        <div>
+          <span class="editorial-eyebrow" data-i18n="signaturesEyebrow">Kitchen Curated</span>
+          <h2 class="editorial-heading" data-i18n="signaturesTitle">Popular Dishes</h2>
+        </div>
+        <p class="editorial-sub" data-i18n="signaturesSub">Most loved plates prepared fresh from our tandoor and wok.</p>
+      </div>
+      <div id="signature-grid" class="signature-grid"></div>
+    </section>
+
+    <!-- F. Complete Menu -->
+    <div class="section-editorial-head menu-intro-head">
+      <div>
+        <span class="editorial-eyebrow" data-i18n="menuEyebrow">Complete Carte</span>
+        <h2 class="editorial-heading" data-i18n="menuTitle">Complete Menu</h2>
+      </div>
+      <span id="menu-total-count" class="menu-total-badge">26 Dishes</span>
+    </div>
+
+    <section id="menu-section" class="menu-section" aria-label="Digital Menu">
+      <div id="menu-container"></div>
+      <div id="empty-menu-state" class="empty-state hidden">
+        <p class="empty-state-title" data-i18n="emptyMenuTitle">No dishes match your filter</p>
+        <p class="empty-state-sub" data-i18n="emptyMenuSub">Try clearing your search or selecting another category.</p>
+        <button type="button" id="reset-filters-btn" class="btn btn-secondary" data-i18n="showAllDishes">Show All Dishes</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hospitality Info & Guest Feedback Section -->
+  <section id="hospitality-section" class="hospitality-band" aria-label="Restaurant Information and Feedback">
+    <div class="container hospitality-layout">
+      <div class="hospitality-card">
+        <span class="editorial-eyebrow editorial-eyebrow-gold" data-i18n="hospitalityEyebrow">Hospitality &amp; Visit</span>
+        <h2 class="hospitality-heading" id="info-restaurant-name">Spice Garden Kitchen</h2>
+        <p class="hospitality-copy" data-i18n="hospitalityDesc">
+          Dine comfortably at your table. Orders go straight to our kitchen via WhatsApp, and bills are settled effortlessly at the counter.
+        </p>
+
+        <div class="hospitality-details">
+          <div class="hosp-detail-row">
+            <svg class="hosp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+              <span class="hosp-label" data-i18n="locationLabel">Location</span>
+              <span id="info-address" class="hosp-value">L no.2, Jakhan, Rajpur road, Dehradun 248001</span>
+            </div>
+          </div>
+          <div class="hosp-detail-row">
+            <svg class="hosp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <div>
+              <span class="hosp-label" data-i18n="hoursLabel">Dining Hours</span>
+              <span class="hosp-value-inline">
+                <span id="info-hours">10:00 AM – 11:00 PM</span>
+                <span id="info-status-pill" class="banner-status-pill status-open">Open</span>
+              </span>
+            </div>
+          </div>
+          <div class="hosp-detail-row">
+            <svg class="hosp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+            <div>
+              <span class="hosp-label" data-i18n="payCounterLabel">Payment</span>
+              <span class="hosp-value" data-i18n="counterPaymentMethods">Cash and UPI accepted at the counter.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hospitality-actions">
+          <a id="info-call-link" href="tel:+919027523282" class="hosp-btn hosp-btn-gold" data-i18n="callBtn">Call</a>
+          <a id="info-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="hosp-btn hosp-btn-wa" data-i18n="whatsappBtn">WhatsApp</a>
+          <a id="info-maps-link" href="#" target="_blank" rel="noopener noreferrer" class="hosp-btn hosp-btn-ghost" data-i18n="directionsBtn">Directions</a>
+        </div>
+      </div>
+
+      <!-- Customer Reviews & Feedback Section -->
+      <section id="feedback-section" class="feedback-panel" aria-label="Customer Feedback">
+        <!-- 1. Customer Reviews (Displayed First) -->
+        <div id="feedback-reviews-block" class="feedback-reviews-block">
+          <div class="reviews-header-row">
+            <h3 class="reviews-section-heading" data-i18n="fbReviewsHeading">Customer Reviews</h3>
+            <span id="reviews-count-badge" class="reviews-count-badge hidden">0</span>
+          </div>
+          <div id="feedback-history-list" class="reviews-grid" aria-live="polite"></div>
+          <p id="feedback-empty-state" class="reviews-empty-state" data-i18n="fbNoReviewsYet">
+            No customer reviews yet. Be the first to share your experience below.
+          </p>
+        </div>
+
+        <!-- 2. Customer Feedback Form (Below Reviews) -->
+        <button
+          type="button"
+          id="feedback-toggle-btn"
+          class="panel-toggle-btn"
+          aria-expanded="false"
+          aria-controls="feedback-panel-body"
+        >
+          <span class="panel-toggle-title">
+            <span class="gold-star" aria-hidden="true">&#9733;</span>
+            <span data-i18n="feedbackTitle">Share Your Experience ❤️</span>
+          </span>
+          <span class="panel-chevron" aria-hidden="true">&#9662;</span>
+        </button>
+
+        <div id="feedback-panel-body" class="panel-body hidden">
+          <h3 class="feedback-share-heading" data-i18n="fbShareHeading">Share Your Experience ❤️</h3>
+          <p class="panel-intro-note" data-i18n="feedbackLocalNote">
+            Feedback is saved locally in this browser. Use "Send Feedback on WhatsApp" if you want to share it directly with the restaurant.
+          </p>
+          <form id="feedback-form" class="feedback-form" novalidate>
+            <div class="form-group">
+              <label for="fb-name" class="field-label" data-i18n="fbNameLabel">Your Name (Optional)</label>
+              <input type="text" id="fb-name" class="text-input" maxlength="60" placeholder="Enter your name" />
+            </div>
+
+            <div class="form-group">
+              <label for="fb-comments" class="field-label" data-i18n="fbCommentsLabel">Your Feedback</label>
+              <textarea id="fb-comments" class="text-input textarea-input" rows="3" maxlength="300" placeholder="Write your feedback..." required></textarea>
+            </div>
+
+            <p id="fb-error" class="field-error hidden" role="alert"></p>
+
+            <div class="feedback-actions">
+              <button type="submit" id="fb-submit-btn" class="btn btn-primary" data-i18n="fbSubmitBtn">Submit Feedback</button>
+            </div>
+          </form>
+
+          <div id="feedback-thankyou" class="feedback-thankyou hidden" role="status" aria-live="polite">
+            <h3 data-i18n="fbThanksTitle">Thank you for your feedback!</h3>
+            <p data-i18n="fbThanksDesc">Your review has been saved in this browser. Tap below to optionally send it to our WhatsApp.</p>
+            <div class="feedback-actions">
+              <a id="fb-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n="fbSendWhatsApp">
+                Send Feedback on WhatsApp
+              </a>
+              <button type="button" id="fb-new-btn" class="btn btn-outline" data-i18n="fbWriteAnother">Write Another</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- Restaurant Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand-col">
+        <div class="footer-brand-row">
+          <div class="footer-logo-frame">
+            <img id="footer-logo" src="assets/logo.png" alt="Spice Garden Kitchen Logo" width="56" height="56" loading="lazy" decoding="async" class="footer-logo" />
+          </div>
+          <div>
+            <h2 id="footer-restaurant-name" class="footer-heading">Spice Garden Kitchen</h2>
+            <p id="footer-tagline" class="footer-tagline-text">Authentic Indian &amp; Indo-Chinese Flavors, Served Fresh.</p>
+          </div>
+        </div>
+        <p class="footer-description" data-i18n="footerDesc">
+          Freshly prepared Indian &amp; Indo-Chinese specialties ordered directly from your table.
+        </p>
+        <div class="footer-meta-list">
+          <p id="footer-address" class="footer-text"></p>
+          <p id="footer-hours" class="footer-text"></p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-subheading" data-i18n="footerContactHeading">Contact &amp; Quick Links</h3>
+        <ul class="footer-links">
+          <li>
+            <a id="footer-call-link" href="tel:+919027523282">
+              <span data-i18n="footerCall">Call Restaurant</span> (<span id="footer-phone-display">+91 90275 23282</span>)
+            </a>
+          </li>
+          <li><a id="footer-whatsapp-link" href="https://wa.me/919027523282" target="_blank" rel="noopener noreferrer" data-i18n="footerWhatsapp">Order / Chat on WhatsApp</a></li>
+          <li><a id="footer-maps-link" href="https://www.google.com/maps/search/?api=1&query=L+No+2%2C+Jakhan%2C+Rajpur+Road%2C+Dehradun+248001" target="_blank" rel="noopener noreferrer" data-i18n="footerMaps">View on Google Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-community-col">
+        <div id="footer-social-section">
+          <h3 class="footer-subheading" data-i18n="footerFollowHeading">Follow Us</h3>
+          <div id="footer-social-links" class="social-links"></div>
+        </div>
+        <div class="footer-bottom-meta">
+          <p id="footer-copyright" class="footer-copyright"></p>
+          <button type="button" id="open-settings-btn" class="footer-settings-btn" aria-label="Open Settings">
+            <span aria-hidden="true">&#9881;</span> Settings
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top-btn" class="back-to-top-btn hidden" aria-label="Back to top">&uarr;</button>
+
+  <!-- Floating Bottom Cart Bar -->
+  <div id="floating-cart-bar" class="floating-cart-bar hidden" role="region" aria-label="Shopping Cart Summary">
+    <div class="container floating-cart-inner">
+      <div class="cart-summary-info">
+        <span id="cart-bar-count" class="cart-bar-count">0 ITEMS</span>
+        <span class="cart-bar-divider" aria-hidden="true">&bull;</span>
+        <span class="cart-bar-total-label"><span data-i18n="totalLabel">Total</span> <strong id="cart-bar-total">&#8377;0</strong></span>
+      </div>
+      <button type="button" id="open-checkout-btn" class="btn-checkout" data-i18n="viewCartBtn">
+        View Cart &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-notification" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Dedicated Food Details & Customization View -->
+  <div id="customize-modal" class="modal-overlay pdp-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="customize-modal-title">
+    <div class="modal-backdrop" id="customize-backdrop"></div>
+    <div class="modal-dialog pdp-dialog">
+      <div class="customize-hero pdp-hero">
+        <img id="customize-dish-image" src="assets/paneer-tikka.jpg" alt="" width="800" height="560" decoding="async" class="customize-hero-img" />
+        <div class="pdp-hero-scrim" aria-hidden="true"></div>
+        <button type="button" id="close-customize-btn" class="modal-close-btn customize-close-floating" aria-label="Close food details">&times;</button>
+      </div>
+
+      <div class="pdp-scroll-body">
+        <div class="pdp-header-block">
+          <div class="pdp-badges-row">
+            <span id="customize-diet-badge" class="diet-badge diet-badge-inline" aria-hidden="true"></span>
+            <span id="customize-featured-badge" class="dish-badge-pill dish-badge-inline hidden">Bestseller</span>
+            <span id="customize-category-pill" class="pdp-category-pill">Starters</span>
+          </div>
+          <div class="pdp-title-price-row">
+            <h2 id="customize-modal-title" class="modal-title customize-dish-title">Dish Name</h2>
+            <span id="customize-unit-price" class="pdp-unit-price">&#8377;0</span>
+          </div>
+          <p id="customize-dish-desc" class="customize-dish-desc"></p>
+        </div>
+
+        <div id="customize-sizes-section" class="customize-section hidden">
+          <div class="customize-heading-row">
+            <h3 class="customize-heading" data-i18n="chooseSize">Choose Size</h3>
+            <span class="customize-required-pill" data-i18n="requiredLabel">Required</span>
+          </div>
+          <div id="customize-sizes-list" class="customize-options"></div>
+        </div>
+
+        <div id="customize-addons-section" class="customize-section hidden">
+          <h3 class="customize-heading" data-i18n="chooseAddons">Extra Add-ons</h3>
+          <div id="customize-addons-list" class="customize-options"></div>
+        </div>
+
+        <div class="customize-section pdp-notes-section">
+          <label for="customize-notes-input" class="customize-heading pdp-notes-label" data-i18n="specialInstrLabel">Special Instructions (Optional)</label>
+          <input
+            type="text"
+            id="customize-notes-input"
+            class="text-input"
+            maxlength="120"
+            placeholder="e.g. Less spicy, extra chutney, no onion..."
+          />
+        </div>
+
+        <p id="customize-error" class="field-error hidden" role="alert"></p>
+
+        <!-- Smart Related Recommendations -->
+        <section id="pdp-related-section" class="pdp-related-section hidden" aria-label="You May Also Like">
+          <h3 class="pdp-related-heading" data-i18n="youMayAlsoLike">YOU MAY ALSO LIKE</h3>
+          <div id="pdp-related-grid" class="related-grid"></div>
+        </section>
+      </div>
+
+      <div class="pdp-sticky-footer">
+        <div class="qty-control customize-qty-control" aria-label="Quantity selector">
+          <button type="button" id="customize-qty-minus" class="qty-btn" aria-label="Decrease quantity">&minus;</button>
+          <span id="customize-qty-value" class="qty-value">1</span>
+          <button type="button" id="customize-qty-plus" class="qty-btn" aria-label="Increase quantity">+</button>
+        </div>
+        <button type="button" id="confirm-customize-btn" class="btn btn-primary customize-add-btn">
+          <span data-i18n="addToCartBtn">Add to Cart</span> &mdash; <strong id="customize-price-total">&#8377;0</strong>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Dialog Modal -->
+  <div id="confirm-modal" class="modal-overlay hidden" role="alertdialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-backdrop" id="confirm-backdrop"></div>
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <h2 id="confirm-modal-title" class="modal-title">Confirm Action</h2>
+        <button type="button" id="confirm-cancel-x" class="modal-close-btn" aria-label="Cancel">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-modal-message" class="confirm-message"></p>
+        <div class="confirm-actions">
+          <button type="button" id="confirm-cancel-btn" class="btn btn-outline">Cancel</button>
+          <button type="button" id="confirm-ok-btn" class="btn btn-primary">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer (Mobile Full-Height Bottom Sheet / Desktop Slide-Over Drawer) -->
+  <div id="checkout-modal" class="modal-overlay cart-drawer-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog cart-drawer-dialog">
+      <div class="modal-header cart-drawer-header">
+        <div class="cart-header-text">
+          <h2 id="modal-title" class="modal-title" data-i18n="cartTitle">Your Order</h2>
+          <p id="modal-subtitle" class="cart-table-subtitle">Not Assigned</p>
+        </div>
+        <button type="button" id="close-modal-btn" class="modal-close-btn" aria-label="Close cart">&times;</button>
+      </div>
+
+      <!-- Cart Review & Place Order View -->
+      <div id="view-order-summary" class="cart-view">
+        <div class="cart-scroll-body">
+          <!-- Cart Empty State inside Drawer -->
+          <div id="modal-empty-cart" class="empty-state hidden">
+            <p class="empty-state-title" data-i18n="emptyCartTitle">Your cart is empty</p>
+            <p class="empty-state-sub" data-i18n="emptyCartSub">Add delicious dishes from the menu to place an order.</p>
+            <button type="button" id="empty-browse-btn" class="btn btn-primary btn-sm" data-i18n="browseMenuBtn">Browse Menu</button>
+          </div>
+
+          <!-- Cart Items & Totals -->
+          <div id="checkout-items-section" class="checkout-items-section">
+            <div class="cart-section-head">
+              <span class="cart-section-title" data-i18n="selectedDishesLabel">Selected Dishes</span>
+              <span id="summary-restaurant-name" class="cart-rest-chip">Spice Garden Kitchen</span>
+            </div>
+
+            <div id="summary-items-list" class="cart-items-list" role="list" aria-label="Selected dishes"></div>
+
+            <!-- Optional Kitchen Note -->
+            <div class="notes-field">
+              <label for="order-notes-input" class="field-label" data-i18n="specialInstrLabel">Kitchen Instructions (Optional)</label>
+              <input
+                type="text"
+                id="order-notes-input"
+                class="text-input"
+                maxlength="140"
+                placeholder="e.g., Less spicy, No onion, Extra chutney"
+              />
+              <div class="quick-notes-chips">
+                <button type="button" class="quick-note-chip" data-note="Less spicy">Less spicy</button>
+                <button type="button" class="quick-note-chip" data-note="No onion">No onion</button>
+                <button type="button" class="quick-note-chip" data-note="Extra gravy">Extra gravy</button>
+                <button type="button" class="quick-note-chip" data-note="Jain preparation">Jain preparation</button>
+              </div>
+            </div>
+
+            <!-- Transparent Bill Breakdown -->
+            <div class="order-totals-box">
+              <div class="total-row">
+                <span data-i18n="totalItemsLabel">Total Items</span>
+                <strong id="summary-total-items">0</strong>
+              </div>
+              <div class="total-row">
+                <span data-i18n="subtotalLabel">Subtotal</span>
+                <strong id="summary-subtotal">&#8377;0</strong>
+              </div>
+              <div id="row-gst" class="total-row hidden">
+                <span id="summary-gst-label">GST</span>
+                <strong id="summary-gst">&#8377;0</strong>
+              </div>
+              <div id="row-service-charge" class="total-row hidden">
+                <span id="summary-sc-label">Service Charge</span>
+                <strong id="summary-sc">&#8377;0</strong>
+              </div>
+              <div class="total-row grand-total-row">
+                <span data-i18n="grandTotalLabel">Total Bill</span>
+                <strong id="summary-grand-total">&#8377;0</strong>
+              </div>
+            </div>
+
+            <!-- Compact Counter Payment Box -->
+            <div class="counter-payment-note">
+              <svg class="counter-payment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+              <div class="counter-payment-copy">
+                <div class="counter-payment-title" data-i18n="payAtCounterTitle">Payment at Counter</div>
+                <div class="counter-payment-methods" data-i18n="counterPaymentMethods">Cash &amp; UPI accepted.</div>
+              </div>
+            </div>
+
+            <div id="closed-checkout-warning" class="safety-notice hidden"></div>
+          </div>
+        </div>
+
+        <!-- Compact Sticky Checkout Footer -->
+        <div id="cart-sticky-footer" class="cart-sticky-footer">
+          <div class="sticky-total-bar">
+            <span class="sticky-total-label" data-i18n="grandTotalLabel">Total Bill</span>
+            <strong id="footer-grand-total" class="sticky-total-amount">&#8377;0</strong>
+          </div>
+          <p class="whatsapp-submit-note" data-i18n="whatsappManualSendNote">
+            WhatsApp will open with your order. Tap Send to confirm.
+          </p>
+          <div class="checkout-actions">
+            <div class="checkout-primary-row">
+              <button type="button" id="add-more-btn" class="btn btn-outline btn-add-more" data-i18n="addMoreBtn">
+                + Add More
+              </button>
+              <button type="button" id="send-order-btn" class="btn btn-primary btn-send-kitchen" data-i18n="placeOrderBtn">
+                Place Order via WhatsApp
+              </button>
+            </div>
+            <button type="button" id="clear-cart-modal-btn" class="btn btn-link-danger" data-i18n="clearCartBtn">
+              Clear Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp Handoff View (Manual Send Required, Zero Fake Confirmation) -->
+      <div id="view-whatsapp-handoff" class="cart-view hidden">
+        <div class="cart-scroll-body">
+          <div class="payment-status-card handoff-card">
+            <div class="handoff-check" aria-hidden="true">&#8599;</div>
+            <h3 class="payment-question" data-i18n="handoffTitle">Complete Your Order in WhatsApp</h3>
+            <p class="handoff-note" data-i18n="handoffDesc">
+              WhatsApp has opened with your order details pre-filled. <strong>Please tap "Send" inside WhatsApp</strong> to deliver your order to our kitchen.
+            </p>
+            <p id="handoff-ref-note" class="handoff-ref-note hidden"></p>
+            <p id="handoff-popup-note" class="handoff-popup-note hidden" data-i18n="popupBlockedNote">
+              Your browser blocked auto-opening WhatsApp. Tap "Open WhatsApp Again" below to send your order.
+            </p>
+          </div>
+
+          <div class="counter-payment-card">
+            <h4 class="counter-card-heading" data-i18n="payAtCounterTitle">Pay at Restaurant Counter</h4>
+            <p class="counter-card-methods" data-i18n="counterPaymentMethods">Cash and UPI accepted at the counter.</p>
+            <p id="handoff-counter-upi-ref" class="counter-upi-ref hidden"></p>
+          </div>
+
+          <div class="handoff-preview-wrap">
+            <p class="field-label" data-i18n="preparedMsgLabel">Prepared WhatsApp Message:</p>
+            <pre id="whatsapp-message-preview" class="message-preview"></pre>
+          </div>
+        </div>
+
+        <div class="cart-sticky-footer">
+          <div class="checkout-actions">
+            <a id="reopen-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" data-i18n="openWhatsappAgainBtn">
+              Open WhatsApp Again
+            </a>
+            <button type="button" id="reset-after-order-btn" class="btn btn-primary btn-block" data-i18n="startNewOrderBtn">
+              Start New Order (Clear Cart)
+            </button>
+            <button type="button" id="keep-cart-close-btn" class="btn btn-outline btn-block" data-i18n="keepCartBtn">
+              Back to Menu
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Customer Name Modal (Shown before opening WhatsApp Order) -->
+  <div id="customer-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="customer-modal-title">
+    <div class="modal-backdrop" id="customer-backdrop"></div>
+    <div class="modal-dialog modal-dialog-sm customer-dialog">
+      <div class="modal-header customer-modal-header">
+        <div>
+          <span class="customer-eyebrow" data-i18n="customerModalEyebrow">Quick Final Step</span>
+          <h2 id="customer-modal-title" class="modal-title customer-modal-title" data-i18n="customerModalTitle">Before We Place Your Order</h2>
+        </div>
+        <button type="button" id="customer-close-x" class="modal-close-btn" aria-label="Go Back">&times;</button>
+      </div>
+      <div class="modal-body customer-modal-body">
+        <div class="customer-table-chip">
+          <span class="table-dot" aria-hidden="true"></span>
+          <span class="customer-table-label" data-i18n="detectedTableLabel">Detected Table:</span>
+          <strong id="customer-table-display">Not Assigned</strong>
+        </div>
+
+        <form id="customer-details-form" class="customer-form" novalidate>
+          <div class="form-group">
+            <label for="customer-name-input" class="field-label">
+              <span data-i18n="customerNameLabel">Customer Name</span> <span class="required-star" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="customer-name-input"
+              class="text-input customer-name-input"
+              maxlength="60"
+              autocomplete="name"
+              placeholder="Enter your full name"
+              required
+            />
+            <p id="customer-name-error" class="field-error hidden" role="alert"></p>
+          </div>
+
+          <p class="customer-whatsapp-note" data-i18n="customerWhatsappHint">
+            Your order opens in WhatsApp. You stay in control and tap Send to confirm.
+          </p>
+
+          <div class="customer-modal-actions">
+            <button type="submit" id="customer-continue-btn" class="btn btn-primary btn-block" data-i18n="continueWhatsappBtn">
+              Continue to WhatsApp
+            </button>
+            <button type="button" id="customer-back-btn" class="btn btn-outline btn-block" data-i18n="goBackBtn">
+              Go Back
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal (Password Gate + Compact Table QR Generator) -->
+  <div id="settings-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal-backdrop" id="settings-backdrop"></div>
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="settings-modal-title" class="modal-title">Settings</h2>
+          <p id="settings-modal-subtitle" class="modal-subtitle">Enter admin password to continue</p>
+        </div>
+        <button type="button" id="close-settings-btn" class="modal-close-btn" aria-label="Close settings">&times;</button>
+      </div>
+
+      <!-- Password Gate View -->
+      <div id="settings-auth-view" class="modal-body">
+        <form id="settings-auth-form" class="settings-form" novalidate>
+          <div class="form-group">
+            <label for="settings-password-input" class="field-label">Admin Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="settings-password-input"
+                class="text-input password-input"
+                placeholder="Enter password"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                type="button"
+                id="toggle-password-btn"
+                class="password-toggle-btn"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                <svg id="eye-icon-show" class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <svg id="eye-icon-hide" class="eye-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+              </button>
+            </div>
+            <p id="settings-auth-error" class="field-error hidden" role="alert"></p>
+          </div>
+          <p class="settings-security-note">
+            Note: Client-side password access is a convenience lock only, not secure server authentication.
+          </p>
+          <div class="settings-actions">
+            <button type="submit" id="unlock-settings-btn" class="btn btn-primary btn-block">Unlock</button>
+            <button type="button" id="cancel-settings-btn" class="btn btn-outline btn-block">Close</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Unlocked Admin Settings & Table QR Generator -->
+      <div id="settings-qr-view" class="modal-body hidden">
+        <div class="settings-tabs" role="tablist" aria-label="Settings Sections">
+          <button type="button" class="settings-tab active" data-settings-tab="qr" role="tab" aria-selected="true">Table QR Codes</button>
+          <button type="button" class="settings-tab" data-settings-tab="restaurant" role="tab" aria-selected="false">Restaurant Info</button>
+        </div>
+
+        <!-- Tab 1: Table QR Generator & Individual / ZIP Downloads -->
+        <div id="settings-pane-qr" class="settings-pane">
+          <div class="form-group">
+            <label for="qr-total-tables-input" class="field-label">Total Tables (1&ndash;100)</label>
+            <input
+              type="number"
+              id="qr-total-tables-input"
+              class="text-input"
+              min="1"
+              max="100"
+              step="1"
+              value="20"
+            />
+          </div>
+
+          <div class="settings-actions">
+            <button type="button" id="generate-qr-btn" class="btn btn-primary btn-block">Generate QR Codes</button>
+            <button type="button" id="download-all-qr-btn" class="btn btn-secondary btn-block">Download All QR Codes (ZIP)</button>
+          </div>
+
+          <p id="qr-status-message" class="qr-status-message hidden" role="status" aria-live="polite"></p>
+          <div id="qr-preview-grid" class="qr-preview-grid hidden"></div>
+        </div>
+
+        <!-- Tab 2: Restaurant Details, WhatsApp & Counter UPI Reference -->
+        <div id="settings-pane-restaurant" class="settings-pane hidden">
+          <p class="settings-security-note">
+            Changes saved here are stored in this browser's <code>localStorage</code> only. Update <code>RESTAURANT_CONFIG</code> in <code>js/config.js</code> for site-wide defaults.
+          </p>
+          <form id="settings-restaurant-form" class="settings-form" novalidate>
+            <div class="form-group">
+              <label for="adm-rest-name" class="field-label">Restaurant Name *</label>
+              <input type="text" id="adm-rest-name" class="text-input" maxlength="80" required />
+            </div>
+            <div class="form-group">
+              <label for="adm-rest-tagline" class="field-label">Tagline</label>
+              <input type="text" id="adm-rest-tagline" class="text-input" maxlength="120" />
+            </div>
+            <div class="settings-form-grid">
+              <div class="form-group">
+                <label for="adm-rest-phone" class="field-label">Phone Number</label>
+                <input type="tel" id="adm-rest-phone" class="text-input" maxlength="20" placeholder="+919027523282" />
+              </div>
+              <div class="form-group">
+                <label for="adm-rest-whatsapp" class="field-label">WhatsApp Number *</label>
+                <input type="tel" id="adm-rest-whatsapp" class="text-input" maxlength="18" placeholder="919027523282" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="adm-rest-upi" class="field-label">Counter Reference UPI ID (Display Only)</label>
+              <input type="text" id="adm-rest-upi" class="text-input" maxlength="80" placeholder="spicegarden@upi" />
+            </div>
+            <div class="form-group">
+              <label for="adm-rest-address" class="field-label">Address</label>
+              <input type="text" id="adm-rest-address" class="text-input" maxlength="160" />
+            </div>
+            <div class="form-group">
+              <label for="adm-social-instagram" class="field-label">Instagram Profile URL (Optional)</label>
+              <input type="url" id="adm-social-instagram" class="text-input" maxlength="200" placeholder="https://instagram.com/yourhandle" />
+            </div>
+            <div class="settings-form-grid">
+              <div class="form-group">
+                <label for="adm-social-facebook" class="field-label">Facebook Page URL (Optional)</label>
+                <input type="url" id="adm-social-facebook" class="text-input" maxlength="200" placeholder="https://facebook.com/yourpage" />
+              </div>
+              <div class="form-group">
+                <label for="adm-social-google" class="field-label">Google Reviews / Maps URL</label>
+                <input type="url" id="adm-social-google" class="text-input" maxlength="200" placeholder="https://maps.google.com/?q=..." />
+              </div>
+            </div>
+            <div class="settings-form-grid">
+              <div class="form-group">
+                <label for="adm-open-time" class="field-label">Opening Time</label>
+                <input type="time" id="adm-open-time" class="text-input" />
+              </div>
+              <div class="form-group">
+                <label for="adm-close-time" class="field-label">Closing Time</label>
+                <input type="time" id="adm-close-time" class="text-input" />
+              </div>
+            </div>
+            <div class="settings-checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="adm-hours-enabled" /> Enforce Operating Hours
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="adm-manual-ordering" /> Ordering Enabled
+              </label>
+            </div>
+            <p id="settings-rest-status" class="qr-status-message hidden" role="status" aria-live="polite"></p>
+            <div class="settings-actions">
+              <button type="submit" id="save-rest-settings-btn" class="btn btn-primary btn-block">Save Restaurant Settings</button>
+              <button type="button" id="reset-rest-settings-btn" class="btn btn-outline btn-block">Restore Defaults</button>
+            </div>
+          </form>
+        </div>
+
+        <button type="button" id="lock-settings-btn" class="btn btn-outline btn-block">Close / Lock</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Exit Confirmation Modal (Shown only at root screen on Back) -->
+  <div id="exit-confirm-modal" class="modal-overlay exit-confirm-overlay hidden" role="alertdialog" aria-modal="true" aria-labelledby="exit-confirm-title">
+    <div class="modal-backdrop" id="exit-confirm-backdrop"></div>
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <h2 id="exit-confirm-title" class="modal-title">Exit Menu</h2>
+        <button type="button" id="exit-confirm-close-x" class="modal-close-btn" aria-label="Stay on menu">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="exit-confirm-message" class="confirm-message">Are you sure you want to exit?</p>
+        <div class="confirm-actions">
+          <button type="button" id="exit-confirm-no-btn" class="btn btn-outline">NO – Stay</button>
+          <button type="button" id="exit-confirm-yes-btn" class="btn btn-primary">YES – Exit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/menu-data.js" defer></script>
+  <script src="js/modules/language.js" defer></script>
+  <script src="js/modules/settings.js" defer></script>
+  <script src="js/modules/coupons.js" defer></script>
+  <script src="js/modules/billing.js" defer></script>
+  <script src="js/modules/cart.js" defer></script>
+  <script src="js/modules/filters.js" defer></script>
+  <script src="js/modules/menu.js" defer></script>
+  <script src="js/modules/customization.js" defer></script>
+  <script src="js/modules/search.js" defer></script>
+  <script src="js/modules/whatsapp.js" defer></script>
+  <script src="js/modules/feedback.js" defer></script>
+  <script src="js/modules/qr-code.js" defer></script>
+  <script src="js/modules/admin.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
